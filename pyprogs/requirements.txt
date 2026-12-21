@@ -1,7 +1,7 @@
 PlexAPI>=4.18.3
 python-dotenv>=1.2.4
 requests>=2.34.2
-tqdm>=4.70.1
+tqdm>=4.70.2
 psutil>=7.2.2
 py-cpuinfo>=9.0.0
 Pillow>=13.0.0
