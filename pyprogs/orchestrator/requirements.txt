@@ -5,4 +5,4 @@ psutil>=7.2.2
 PyYAML>=6.0.5
 matplotlib>=3.11.2
 numpy>=2.5.5
-qbittorrent-api>=2026.11.0
+qbittorrent-api>=2026.12.1
